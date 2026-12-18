@@ -51,10 +51,11 @@ symmetric difference. The diversity of a set is the sum of these distances
 over all unordered pairs:
 
 ```math
-\begin{aligned}
-d(D_i,D_j) &= \lvert (D_i\setminus D_j)\cup(D_j\setminus D_i)\rvert, \\
-\delta(\{D_1,\ldots,D_k\}) &= \sum_{1\leq i<j\leq k} d(D_i,D_j).
-\end{aligned}
+d(D_i,D_j) = \lvert (D_i\setminus D_j)\cup(D_j\setminus D_i)\rvert,
+```
+
+```math
+\delta(\{D_1,\ldots,D_k\}) = \sum_{1\leq i<j\leq k} d(D_i,D_j).
 ```
 
 The exact task returns one set of maximum diversity, if at least `k`
