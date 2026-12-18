@@ -146,12 +146,12 @@ Main directories:
 
 The solver and JNI sources are maintained in Marco Calautti's
 [Datalog Diverse Why-Provenance repository](https://gitlab.com/mcalautti/datalog-diverse-why-provenance).
-The [source revision used by this project](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/tree/4873700e11412c9242b6249f7aea0f488982f8ef)
-retains its own [license](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/blob/4873700e11412c9242b6249f7aea0f488982f8ef/LICENSE).
+The [current source revision](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/tree/2aa5f6c6205ecd3014de75d5c243cf54cb5a3755)
+retains its own [license](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/blob/2aa5f6c6205ecd3014de75d5c243cf54cb5a3755/LICENSE).
 
 The Java workflow below uses the libraries bundled in `code/lib/`. To obtain
 and rebuild the native sources, follow the upstream
-[build instructions](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/blob/4873700e11412c9242b6249f7aea0f488982f8ef/why-sat/README.md).
+[build instructions](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/blob/2aa5f6c6205ecd3014de75d5c243cf54cb5a3755/why-sat/README.md).
 
 ## Requirements
 

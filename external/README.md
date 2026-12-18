@@ -1,5 +1,5 @@
 # Upstream Native Source
 
 The solver and JNI sources are available in
-[Marco Calautti's Datalog Diverse Why-Provenance repository](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/tree/4873700e11412c9242b6249f7aea0f488982f8ef)
-at the revision used by this project.
+[Marco Calautti's Datalog Diverse Why-Provenance repository](https://gitlab.com/mcalautti/datalog-diverse-why-provenance/-/tree/2aa5f6c6205ecd3014de75d5c243cf54cb5a3755)
+at its current revision, which includes build instructions.
